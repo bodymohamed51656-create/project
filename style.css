@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 50px;
+    padding-left: 50px;
+    padding-right: 90px;
+    align-items: center;
+    height: 100px;
+}
+header img{
+    width: 200px;
+    height: 100px;
+}
+#A{
+    width: 50px;
+    height: 50px;
+    border: gray solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+main{
+    background-image: url(https://coffe-shop-kappa.vercel.app/image/coffe%20image.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-left: 100px;
+    margin-right: 100px;
+    border-radius: 30px;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    color: white;
+    font-size: large;
+}
+section{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    font-size: x-large;
+}
+section h3{
+    color: #493628;
+}
+section h2{
+    color: #ab886d;
+}
+#service-icon{
+    background-color: gray;
+    border-radius: 45px;
+    width: 50px;
+    height: 50px;
+    color: #493628;
+    justify-content: center;
+    align-content: center;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+    justify-content: center;
+    align-content: center;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.all{
+    display: flex;
+}
+.text{
+    align-content: center;
+    padding-left: 7px;
+    margin-left: 10px;
+}
+.B{
+    width: 210px;
+    height: 210px;  
+}
+.text p{
+text-align: start;
+margin: 5px;
+font-size: small;
+line-height: 20px;
+width: 250px;
+}
+.text h4{
+text-align: start;
+margin: 5px;
+}
+.story{
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    margin: 50px;
+    
+}
+.story h4{
+    text-transform: uppercase;
+    color: #3f4246;
+}
+.story h1{
+    text-transform: capitalize;
+}
+.image{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    align-content: center;
+}
+.image img{
+    width: 700px;
+    height: 755px;
+}
+.text2{
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    margin: 100px;
+    line-height: 50px;
+}
+.text2 h4{
+    text-transform: uppercase;
+    color: #493628;
+}
+.text2 h1{
+    text-transform: capitalize;
+    color: #ab886d;
+  
+
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    margin: 90px;
+    align-content: center;
+padding-left: 150px;
+}
+.right{
+    line-height: 50px;
+}
+.right h1{
+    color: #493628;
+    text-transform: uppercase;
+}
+.link{
+    display: flex;
+    height: 100px;
+    gap: 50px;
+    margin-top: 10px;
+    padding-left: 20px;
+    color: black;
+    font-size: x-large;
+}
+a:link{
+    color: #212529;
+}
+
+
+
+
